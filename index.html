@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Baccarat Predictor</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+</head>
+<body>
+<div class="container">
+  <h1>Baccarat AI Predictor</h1>
+  <div class="circle" id="circle"><span id="winrate">--%</span></div>
+  <div class="result" id="result">Chưa có dự đoán</div>
+  <div class="buttons">
+    <button id="btnP" class="player">Player</button>
+    <button id="btnB" class="banker">Banker</button>
+    <button id="btnT" class="tie">Tie</button>
+    <button id="btnReset" class="reset">Reset</button>
+  </div>
+  <div class="history-box"><h3>Lịch sử</h3><div id="history" class="history"></div></div>
+</div>
+<script src="script.js"></script>
+</body></html>

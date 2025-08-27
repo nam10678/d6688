@@ -1,0 +1,9 @@
+body{background:#101820;color:#fff;font-family:Arial;text-align:center}
+.container{padding:20px}.circle{width:140px;height:140px;border-radius:50%;border:6px solid #444;
+display:flex;align-items:center;justify-content:center;margin:0 auto 20px;background:#222}
+.circle span{font-size:28px;font-weight:bold}.result{font-size:22px;margin:10px}
+button{margin:5px;padding:10px 20px;font-size:18px;color:#fff;border:none;border-radius:6px;cursor:pointer}
+.player{background:#007bff}.banker{background:#dc3545}.tie{background:#6c757d}.reset{background:#17a2b8}
+.history{display:flex;flex-wrap:wrap;justify-content:center;margin-top:10px}
+.history span{margin:2px;padding:6px 10px;border-radius:4px;font-weight:bold}
+.history .P{background:#007bff}.history .B{background:#dc3545}.history .T{background:#6c757d}
